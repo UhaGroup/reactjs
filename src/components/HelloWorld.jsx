@@ -1,7 +1,7 @@
 import React from "react";
 
-function HelloWorld() {
-    return <h1>Hello World</h1>;
+function HelloWorld({ hello , world }) {
+    return <h1>{hello} {world ===  "hi" ? "Hi" : "Hello"}</h1>;
 }
 
 
